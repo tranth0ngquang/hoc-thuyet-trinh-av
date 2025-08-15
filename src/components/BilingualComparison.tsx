@@ -147,10 +147,10 @@ export default function BilingualComparison() {
       {/* Enhanced animated background elements */}
       <div className="absolute inset-0 overflow-hidden">
         <motion.div 
-          className="absolute -top-10 -left-10 w-72 h-72 bg-white/10 rounded-full blur-3xl"
+          className="absolute -top-10 -left-10 w-72 h-72 bg-white/8 rounded-full blur-3xl"
           animate={{
             scale: [1, 1.2, 1],
-            opacity: [0.3, 0.6, 0.3],
+            opacity: [0.2, 0.4, 0.2],
             x: [0, 50, 0],
             y: [0, 30, 0]
           }}
@@ -161,10 +161,10 @@ export default function BilingualComparison() {
           }}
         />
         <motion.div 
-          className="absolute top-1/2 -right-20 w-96 h-96 bg-purple-400/20 rounded-full blur-3xl"
+          className="absolute top-1/2 -right-20 w-96 h-96 bg-purple-400/15 rounded-full blur-3xl"
           animate={{
             scale: [1.2, 1, 1.2],
-            opacity: [0.2, 0.5, 0.2],
+            opacity: [0.15, 0.3, 0.15],
             x: [0, -30, 0],
             y: [0, -40, 0]
           }}
@@ -176,10 +176,10 @@ export default function BilingualComparison() {
           }}
         />
         <motion.div 
-          className="absolute -bottom-20 left-1/3 w-80 h-80 bg-pink-400/15 rounded-full blur-3xl"
+          className="absolute -bottom-20 left-1/3 w-80 h-80 bg-pink-400/12 rounded-full blur-3xl"
           animate={{
             scale: [1, 1.3, 1],
-            opacity: [0.4, 0.7, 0.4],
+            opacity: [0.3, 0.5, 0.3],
             x: [0, 40, 0],
             y: [0, -20, 0]
           }}
@@ -193,10 +193,10 @@ export default function BilingualComparison() {
         
         {/* Additional floating orbs */}
         <motion.div 
-          className="absolute top-1/4 left-1/4 w-32 h-32 bg-cyan-400/10 rounded-full blur-2xl"
+          className="absolute top-1/4 left-1/4 w-32 h-32 bg-cyan-400/8 rounded-full blur-2xl"
           animate={{
             scale: [0.8, 1.1, 0.8],
-            opacity: [0.2, 0.4, 0.2],
+            opacity: [0.15, 0.25, 0.15],
           }}
           transition={{
             duration: 6,
@@ -206,10 +206,10 @@ export default function BilingualComparison() {
           }}
         />
         <motion.div 
-          className="absolute bottom-1/4 right-1/4 w-40 h-40 bg-yellow-400/8 rounded-full blur-2xl"
+          className="absolute bottom-1/4 right-1/4 w-40 h-40 bg-yellow-400/6 rounded-full blur-2xl"
           animate={{
             scale: [1.1, 0.9, 1.1],
-            opacity: [0.1, 0.3, 0.1],
+            opacity: [0.08, 0.2, 0.08],
           }}
           transition={{
             duration: 7,
@@ -424,13 +424,13 @@ export default function BilingualComparison() {
 You can write multiple paragraphs here. The text area will expand to accommodate longer content while maintaining equal height with the Vietnamese side.
 
 Feel free to add detailed explanations, stories, or any lengthy content you want to compare!"
-                          className="glass-input w-full h-80 p-8 rounded-3xl text-white placeholder-white/40 resize-none text-lg leading-relaxed border-2 border-transparent focus:border-blue-400/30 overflow-y-auto scrollbar-thin scrollbar-track-transparent scrollbar-thumb-white/20 hover:scrollbar-thumb-white/30"
+                          className="glass-input w-full h-80 p-8 rounded-3xl text-white placeholder-white/60 resize-none text-lg leading-relaxed border-2 border-transparent focus:border-blue-400/40 overflow-y-auto scrollbar-thin scrollbar-track-transparent scrollbar-thumb-white/30 hover:scrollbar-thumb-white/40"
                           style={{
                             minHeight: '320px',
                             scrollbarWidth: 'thin'
                           }}
                         />
-                        <div className="absolute top-4 right-4 text-white/40 text-sm font-semibold bg-blue-500/20 px-2 py-1 rounded-lg backdrop-blur-sm">
+                        <div className="absolute top-4 right-4 text-white/60 text-sm font-semibold bg-blue-500/30 px-3 py-1 rounded-lg backdrop-blur-sm border border-blue-400/20">
                           EN
                         </div>
                       </div>
@@ -457,13 +457,13 @@ Feel free to add detailed explanations, stories, or any lengthy content you want
 Bạn có thể viết nhiều đoạn văn ở đây. Vùng văn bản sẽ mở rộng để chứa nội dung dài hơn trong khi vẫn duy trì chiều cao bằng với phần tiếng Anh.
 
 Hãy thoải mái thêm các giải thích chi tiết, câu chuyện, hoặc bất kỳ nội dung dài nào bạn muốn so sánh!"
-                          className="glass-input w-full h-80 p-8 rounded-3xl text-white placeholder-white/40 resize-none text-lg leading-relaxed border-2 border-transparent focus:border-pink-400/30 overflow-y-auto scrollbar-thin scrollbar-track-transparent scrollbar-thumb-white/20 hover:scrollbar-thumb-white/30"
+                          className="glass-input w-full h-80 p-8 rounded-3xl text-white placeholder-white/60 resize-none text-lg leading-relaxed border-2 border-transparent focus:border-pink-400/40 overflow-y-auto scrollbar-thin scrollbar-track-transparent scrollbar-thumb-white/30 hover:scrollbar-thumb-white/40"
                           style={{
                             minHeight: '320px',
                             scrollbarWidth: 'thin'
                           }}
                         />
-                        <div className="absolute top-4 right-4 text-white/40 text-sm font-semibold bg-pink-500/20 px-2 py-1 rounded-lg backdrop-blur-sm">
+                        <div className="absolute top-4 right-4 text-white/60 text-sm font-semibold bg-pink-500/30 px-3 py-1 rounded-lg backdrop-blur-sm border border-pink-400/20">
                           VI
                         </div>
                       </div>
